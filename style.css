@@ -1,0 +1,237 @@
+.lato-thin {
+  font-family: "Lato", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+}
+
+.lato-light {
+  font-family: "Lato", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.lato-regular {
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.lato-bold {
+  font-family: "Lato", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.lato-thin-italic {
+  font-family: "Lato", sans-serif;
+  font-weight: 100;
+  font-style: italic;
+}
+
+.lato-light-italic {
+  font-family: "Lato", sans-serif;
+  font-weight: 300;
+  font-style: italic;
+}
+
+.lato-regular-italic {
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.Sobre2{
+    display: none;
+}
+
+/* Reset configurações padrões do Navegador */ 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f5f5f5;
+    font-family: "Lato";
+}
+
+header {
+    background-color: #ddd;
+    display: flex;
+    justify-content:  space-around;
+    align-items: center;
+    padding-top: 1.5rem;
+    max-width: 100%;
+    padding-bottom: 1.5rem;
+    width: 100%;
+    opacity: 0.7;
+}
+
+header h1 {
+    cursor: pointer;
+    transition: opacity, color 0.3s;
+
+}
+
+header h1:hover {
+    opacity: 0.7;
+    color: #49b970;
+}
+
+header a {
+    text-decoration: none;
+    font-weight: bold;
+    color: gray;
+    margin: 0 0.8rem;
+    transition: color 0.3s;
+}
+
+header a:hover {
+    color: #49b970;
+}
+
+div.Sobre {
+    margin-top: 0 auto;
+    text-align: center;
+    max-width: 100%;
+    margin: 3rem auto;
+    border-top: 1px solid #ddd;
+    border-bottom: 1px solid #ddd;
+    padding: 5rem;
+}
+
+.Sobre img {
+    border-radius: 8px;
+}
+
+div.Sobre h2 {
+    padding-bottom: 1.2rem;
+}
+
+div.Sobre h3 {
+    padding-top: 1.2rem;
+    padding-bottom: 1.2rem;
+    text-decoration: underline;
+}
+
+div.Sobre p {
+    color: gray;
+    font-weight: italic;
+    padding-bottom: 2rem;
+    line-height: 2rem;
+}
+
+div.Sobre a {
+    text-decoration: none;
+    border-radius: 8px;
+    text-transform: uppercase;
+    color: #f3f3f3;
+    background-color: #49b970; 
+    padding: 0.8rem;
+}
+
+.Resumo{
+    margin-top: 0 auto;
+    text-align: center;
+    max-width: 100%;
+    margin: 3rem auto;
+    border-top: 1px solid #ddd;
+    border-bottom: 1px solid #ddd;
+    padding: 5rem;
+}
+
+.Resumo h3{
+    padding-bottom: 1.2rem;
+}
+
+.Resumo p {
+    color: gray;
+    line-height: 2rem;
+}
+
+.span-bold{
+    color: black;
+    font-weight: bold;
+}
+
+.Autor{
+    margin-top: 0 auto;
+    text-align: center;
+    max-width: 100%;
+    margin: 3rem auto;
+    border-top: 1px solid #ddd;
+    border-bottom: 1px solid #ddd;
+    padding: 5rem;
+}
+
+.Autor h3 {
+    font-weight: bold;
+    padding-bottom: 1.2rem;
+    
+}
+
+.Autor img {
+    border-radius: 8px;
+    padding-bottom: 1.2rem;
+}
+
+.Autor p {
+    color: gray;
+    font-weight: italic;
+}
+
+.Compra {
+    margin-top: 0 auto;
+    text-align: center;
+    max-width: 100%;
+    margin: 3rem auto;
+    border-top: 1px solid #ddd;
+    border-bottom: 1px solid #ddd;
+    padding: 5rem;
+}
+
+.Compra p {
+    color: gray;
+    padding-bottom: 1.2rem;
+    margin-bottom: 1.2rem;
+}
+
+.Compra a {
+    text-decoration: none;
+    border-radius: 8px;
+    text-transform: uppercase;
+    color: #f3f3f3;
+    background-color: #49b970; 
+    padding: 0.8rem;
+   
+}
+
+.contatos {
+    background-color: #ddd;
+    display: flex;
+    justify-content:  space-around;
+    align-items: center;
+    padding: 1.5rem;
+    max-width: 100%;
+    
+}
+
+.contatos h4 { 
+    padding-bottom: 1.2rem;
+}
+
+.contatos .contatos1{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.contatos .contatos1 a{
+    display: none;
+}
+
+.contatos .contatos1 i {
+    cursor: pointer;
+    text-align: center;
+}
